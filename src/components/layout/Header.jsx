@@ -15,9 +15,6 @@ export default function Header() {
   return (
     <>
       <header className="sticky top-0 z-50 border-b border-black/5 bg-white/95 backdrop-blur">
-        <div className="bg-charcoal px-4 py-2 text-center text-[10px] tracking-wide text-white sm:text-xs">
-          Free delivery on orders above ₹1,999
-        </div>
         <div className="container-page flex h-16 items-center justify-between gap-3 sm:h-18 sm:gap-6">
           <Link
             to="/"
